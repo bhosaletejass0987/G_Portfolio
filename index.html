@@ -1,0 +1,787 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tejas Bhosale — Creative Technologist</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Clash+Display:wght@400;500;600;700&family=Syne:wght@400;500;600;700;800&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+</head>
+<body>
+ 
+  <!-- SCROLL PROGRESS BAR -->
+  <div class="scroll-bar" id="scrollBar"></div>
+ 
+  <!-- CUSTOM CURSOR -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-follower" id="cursorFollower"></div>
+ 
+  <!-- ============================================================
+       NAVIGATION
+  ============================================================ -->
+  <header class="header" id="header">
+    <nav class="nav container">
+      <a href="#home" class="nav__logo">
+        <span class="logo-bracket">&lt;</span>TB<span class="logo-bracket">/&gt;</span>
+      </a>
+ 
+      <ul class="nav__menu" id="navMenu">
+        <li><a href="#home"     class="nav__link" data-section="home">Home</a></li>
+        <li><a href="#about"    class="nav__link" data-section="about">About</a></li>
+        <li><a href="#skills"   class="nav__link" data-section="skills">Skills</a></li>
+        <li><a href="#projects" class="nav__link" data-section="projects">Projects</a></li>
+        <li><a href="#journey"  class="nav__link" data-section="journey">Journey</a></li>
+        <li><a href="#contact"  class="nav__link" data-section="contact">Contact</a></li>
+      </ul>
+ 
+      <div class="nav__actions">
+        <button class="theme-btn" id="themeBtn" title="Toggle theme">
+          <i class="fas fa-moon" id="themeIcon"></i>
+        </button>
+        <button class="menu-btn" id="menuBtn" title="Menu" aria-label="Toggle navigation">
+          <div class="menu-lines">
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+        </button>
+      </div>
+    </nav>
+  </header>
+ 
+  <!-- ============================================================
+       HERO SECTION
+  ============================================================ -->
+  <section class="hero" id="home">
+    <canvas id="heroCanvas"></canvas>
+ 
+    <!-- Floating gradient blobs -->
+    <div class="blob blob--1"></div>
+    <div class="blob blob--2"></div>
+    <div class="blob blob--3"></div>
+ 
+    <div class="hero__inner container">
+      <!-- LEFT: Text content -->
+      <div class="hero__content">
+        <div class="hero__tag animate-in delay-0">
+          <span class="tag-dot"></span>
+          <span>Open to Opportunities</span>
+        </div>
+ 
+        <h1 class="hero__name animate-in delay-1">
+          Tejas<br />
+          <em class="name-em">Bhosale</em>
+        </h1>
+ 
+        <div class="hero__role animate-in delay-2">
+          <span class="role-prefix">I am a </span>
+          <span class="role-typed" id="roleTyped"></span>
+          <span class="role-cursor">_</span>
+        </div>
+ 
+        <p class="hero__quote animate-in delay-3">
+          "I don't just design products — I engineer experiences<br />
+          that blend creativity and technology."
+        </p>
+ 
+        <div class="hero__actions animate-in delay-4">
+          <a href="#projects" class="btn btn--primary">
+            <i class="fas fa-rocket"></i>
+            <span>View Work</span>
+            <div class="btn-shine"></div>
+          </a>
+          <a href="#contact" class="btn btn--ghost">
+            <i class="fas fa-paper-plane"></i>
+            <span>Contact Me</span>
+          </a>
+        </div>
+ 
+        <div class="hero__links animate-in delay-5">
+          <a href="https://github.com" target="_blank" rel="noopener" class="link-icon" title="GitHub">
+            <i class="fab fa-github"></i>
+          </a>
+          <a href="https://linkedin.com" target="_blank" rel="noopener" class="link-icon" title="LinkedIn">
+            <i class="fab fa-linkedin-in"></i>
+          </a>
+          <a href="mailto:bhosaletejass0987@gmail.com" class="link-icon" title="Email">
+            <i class="fas fa-envelope"></i>
+          </a>
+          <a href="tel:+917822820133" class="link-icon" title="Phone">
+            <i class="fas fa-phone"></i>
+          </a>
+        </div>
+      </div>
+ 
+      <!-- RIGHT: Avatar card -->
+      <div class="hero__visual animate-in delay-2">
+        <div class="avatar-wrap">
+          <div class="avatar-ring-outer"></div>
+          <div class="avatar-ring-inner"></div>
+          <div class="avatar-core">
+            <div class="avatar-initials">TB</div>
+          </div>
+          <!-- Orbiting icons -->
+          <div class="orbit-track orbit-track--1">
+            <div class="orbit-icon orbit-icon--react">
+              <i class="fab fa-react"></i>
+            </div>
+          </div>
+          <div class="orbit-track orbit-track--2">
+            <div class="orbit-icon orbit-icon--node">
+              <i class="fab fa-node-js"></i>
+            </div>
+          </div>
+          <div class="orbit-track orbit-track--3">
+            <div class="orbit-icon orbit-icon--java">
+              <i class="fab fa-java"></i>
+            </div>
+          </div>
+        </div>
+ 
+        <!-- Floating skill chips -->
+        <div class="chip chip--1"><i class="fab fa-react"></i> React.js</div>
+        <div class="chip chip--2"><i class="fab fa-node-js"></i> Node.js</div>
+        <div class="chip chip--3"><i class="fab fa-java"></i> Java</div>
+        <div class="chip chip--4"><i class="fas fa-paint-brush"></i> UI/UX</div>
+      </div>
+    </div>
+ 
+    <div class="hero__scroll-cue">
+      <span class="scroll-text">Scroll Down</span>
+      <div class="scroll-arrow">
+        <i class="fas fa-chevron-down"></i>
+      </div>
+    </div>
+  </section>
+ 
+  <!-- ============================================================
+       ABOUT SECTION
+  ============================================================ -->
+  <section class="section about" id="about">
+    <div class="section-bg-grid"></div>
+    <div class="container">
+      <div class="section-head">
+        <span class="section-tag reveal">About</span>
+        <h2 class="section-title reveal delay-1">
+          The Story Behind<br /><span class="grad-text">The Code</span>
+        </h2>
+      </div>
+ 
+      <div class="about__grid">
+        <div class="about__text reveal delay-2">
+          <p>
+            It started with a blank editor and burning curiosity — <span class="text-accent">"What if I could build anything?"</span> That question set everything in motion.
+          </p>
+          <p>
+            I began my journey with the <strong>MERN stack</strong>, learning to turn raw ideas into full-stack, production-ready applications. Every bug fixed, every feature shipped taught me how systems think. Then came <strong>Java Full Stack</strong> — expanding my architectural thinking, discipline, and depth.
+          </p>
+          <p>
+            But somewhere between API endpoints and component trees, I discovered something more powerful: <strong>design thinking</strong>. The question shifted from <em>"Does it work?"</em> to <em>"Does it delight?"</em>
+          </p>
+          <p>
+            Today I sit at a rare intersection — able to engineer a solid backend, craft a pixel-perfect frontend, and ask the harder question: <span class="text-accent">does this truly serve the user?</span> That's the Creative Technologist mindset.
+          </p>
+ 
+          <div class="about__traits">
+            <div class="trait-pill">
+              <i class="fas fa-lightbulb"></i>
+              <span>Creative Thinker</span>
+            </div>
+            <div class="trait-pill">
+              <i class="fas fa-puzzle-piece"></i>
+              <span>Problem Solver</span>
+            </div>
+            <div class="trait-pill">
+              <i class="fas fa-drafting-compass"></i>
+              <span>Future Product Designer</span>
+            </div>
+          </div>
+        </div>
+ 
+        <div class="about__stats reveal delay-3">
+          <div class="stat-box">
+            <div class="stat-value counter" data-target="4">0</div>
+            <div class="stat-name">Projects Built</div>
+            <div class="stat-line"></div>
+          </div>
+          <div class="stat-box">
+            <div class="stat-value counter" data-target="10">0</div>
+            <div class="stat-name">Technologies Learned</div>
+            <div class="stat-line"></div>
+          </div>
+          <div class="stat-box">
+            <div class="stat-value counter" data-target="2">0</div>
+            <div class="stat-name">Stacks Mastered</div>
+            <div class="stat-line"></div>
+          </div>
+          <div class="stat-box stat-box--special">
+            <div class="stat-infinity"><i class="fas fa-infinity"></i></div>
+            <div class="stat-name">Learning Journey</div>
+            <div class="stat-sub">Never Stops</div>
+            <div class="stat-line"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+ 
+  <!-- WAVE -->
+  <div class="wave-sep">
+    <svg viewBox="0 0 1440 90" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+      <path d="M0,45 C240,90 480,0 720,45 C960,90 1200,0 1440,45 L1440,90 L0,90 Z" fill="var(--c-surface2)"/>
+    </svg>
+  </div>
+ 
+  <!-- ============================================================
+       SKILLS SECTION
+  ============================================================ -->
+  <section class="section skills" id="skills">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-tag reveal">Expertise</span>
+        <h2 class="section-title reveal delay-1">
+          Skills &<br /><span class="grad-text">Capabilities</span>
+        </h2>
+      </div>
+ 
+      <div class="skills__grid">
+ 
+        <!-- Frontend -->
+        <div class="skill-card reveal delay-1">
+          <div class="skill-card__header">
+            <div class="skill-card__icon skill-icon--fe">
+              <i class="fas fa-code"></i>
+            </div>
+            <h3>Frontend</h3>
+          </div>
+          <div class="skill-bars">
+            <div class="sbar">
+              <div class="sbar__label">
+                <span><i class="fab fa-html5"></i> HTML5</span>
+                <span>90%</span>
+              </div>
+              <div class="sbar__track"><div class="sbar__fill" data-pct="90"></div></div>
+            </div>
+            <div class="sbar">
+              <div class="sbar__label">
+                <span><i class="fab fa-css3-alt"></i> CSS3 / SASS</span>
+                <span>85%</span>
+              </div>
+              <div class="sbar__track"><div class="sbar__fill" data-pct="85"></div></div>
+            </div>
+            <div class="sbar">
+              <div class="sbar__label">
+                <span><i class="fab fa-js-square"></i> JavaScript</span>
+                <span>80%</span>
+              </div>
+              <div class="sbar__track"><div class="sbar__fill" data-pct="80"></div></div>
+            </div>
+            <div class="sbar">
+              <div class="sbar__label">
+                <span><i class="fab fa-react"></i> React</span>
+                <span>75%</span>
+              </div>
+              <div class="sbar__track"><div class="sbar__fill" data-pct="75"></div></div>
+            </div>
+          </div>
+        </div>
+ 
+        <!-- Backend -->
+        <div class="skill-card reveal delay-2">
+          <div class="skill-card__header">
+            <div class="skill-card__icon skill-icon--be">
+              <i class="fas fa-server"></i>
+            </div>
+            <h3>Backend</h3>
+          </div>
+          <div class="skill-bars">
+            <div class="sbar">
+              <div class="sbar__label">
+                <span><i class="fab fa-node-js"></i> Node.js</span>
+                <span>75%</span>
+              </div>
+              <div class="sbar__track"><div class="sbar__fill" data-pct="75"></div></div>
+            </div>
+            <div class="sbar">
+              <div class="sbar__label">
+                <span><i class="fas fa-leaf"></i> MongoDB</span>
+                <span>70%</span>
+              </div>
+              <div class="sbar__track"><div class="sbar__fill" data-pct="70"></div></div>
+            </div>
+            <div class="sbar">
+              <div class="sbar__label">
+                <span><i class="fas fa-route"></i> Express.js</span>
+                <span>70%</span>
+              </div>
+              <div class="sbar__track"><div class="sbar__fill" data-pct="70"></div></div>
+            </div>
+            <div class="sbar">
+              <div class="sbar__label">
+                <span><i class="fab fa-java"></i> Java</span>
+                <span>60%</span>
+              </div>
+              <div class="sbar__track"><div class="sbar__fill" data-pct="60"></div></div>
+            </div>
+          </div>
+        </div>
+ 
+        <!-- Design -->
+        <div class="skill-card reveal delay-3">
+          <div class="skill-card__header">
+            <div class="skill-card__icon skill-icon--ds">
+              <i class="fas fa-palette"></i>
+            </div>
+            <h3>Design</h3>
+          </div>
+          <div class="skill-bars">
+            <div class="sbar">
+              <div class="sbar__label">
+                <span><i class="fas fa-vector-square"></i> UI/UX Thinking</span>
+                <span>78%</span>
+              </div>
+              <div class="sbar__track"><div class="sbar__fill" data-pct="78"></div></div>
+            </div>
+            <div class="sbar">
+              <div class="sbar__label">
+                <span><i class="fas fa-pen-nib"></i> Figma</span>
+                <span>55%</span>
+              </div>
+              <div class="sbar__track"><div class="sbar__fill" data-pct="55"></div></div>
+            </div>
+            <div class="sbar">
+              <div class="sbar__label">
+                <span><i class="fas fa-object-group"></i> Prototyping</span>
+                <span>60%</span>
+              </div>
+              <div class="sbar__track"><div class="sbar__fill" data-pct="60"></div></div>
+            </div>
+            <div class="sbar">
+              <div class="sbar__label">
+                <span><i class="fas fa-eye"></i> Visual Design</span>
+                <span>72%</span>
+              </div>
+              <div class="sbar__track"><div class="sbar__fill" data-pct="72"></div></div>
+            </div>
+          </div>
+        </div>
+ 
+      </div>
+    </div>
+  </section>
+ 
+  <!-- WAVE FLIP -->
+  <div class="wave-sep wave-sep--flip">
+    <svg viewBox="0 0 1440 90" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+      <path d="M0,45 C240,0 480,90 720,45 C960,0 1200,90 1440,45 L1440,90 L0,90 Z" fill="var(--c-bg)"/>
+    </svg>
+  </div>
+ 
+  <!-- ============================================================
+       PROJECTS SECTION
+  ============================================================ -->
+  <section class="section projects" id="projects">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-tag reveal">Portfolio</span>
+        <h2 class="section-title reveal delay-1">
+          Featured<br /><span class="grad-text">Projects</span>
+        </h2>
+      </div>
+ 
+      <div class="projects__grid">
+ 
+        <!-- PROJECT 1 -->
+        <article class="pcard reveal delay-1">
+          <div class="pcard__top">
+            <div class="pcard__icon pcard__icon--ai">
+              <i class="fas fa-brain"></i>
+            </div>
+            <span class="pcard__num">01</span>
+          </div>
+          <h3 class="pcard__title">AI Resume Analyzer</h3>
+          <p class="pcard__desc">
+            AI-powered resume checker that analyzes resumes, provides intelligent scoring, and delivers actionable improvement suggestions for job seekers aiming higher.
+          </p>
+          <div class="pcard__tags">
+            <span>MongoDB</span>
+            <span>Express</span>
+            <span>React</span>
+            <span>Node.js</span>
+          </div>
+          <div class="pcard__links">
+            <a href="#" class="pcard__link">
+              <i class="fab fa-github"></i> GitHub
+            </a>
+            <a href="#" class="pcard__link pcard__link--primary">
+              <i class="fas fa-arrow-up-right-from-square"></i> Live Demo
+            </a>
+          </div>
+          <div class="pcard__glow"></div>
+        </article>
+ 
+        <!-- PROJECT 2 -->
+        <article class="pcard reveal delay-2">
+          <div class="pcard__top">
+            <div class="pcard__icon pcard__icon--yt">
+              <i class="fab fa-youtube"></i>
+            </div>
+            <span class="pcard__num">02</span>
+          </div>
+          <h3 class="pcard__title">YouTube Clone</h3>
+          <p class="pcard__desc">
+            A fully responsive video streaming UI inspired by YouTube, featuring modern card layouts, sidebar navigation, category filters and search.
+          </p>
+          <div class="pcard__tags">
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>JavaScript</span>
+            <span>Bootstrap</span>
+          </div>
+          <div class="pcard__links">
+            <a href="#" class="pcard__link">
+              <i class="fab fa-github"></i> GitHub
+            </a>
+            <a href="#" class="pcard__link pcard__link--primary">
+              <i class="fas fa-arrow-up-right-from-square"></i> Live Demo
+            </a>
+          </div>
+          <div class="pcard__glow"></div>
+        </article>
+ 
+        <!-- PROJECT 3 -->
+        <article class="pcard reveal delay-3">
+          <div class="pcard__top">
+            <div class="pcard__icon pcard__icon--car">
+              <i class="fas fa-car-side"></i>
+            </div>
+            <span class="pcard__num">03</span>
+          </div>
+          <h3 class="pcard__title">Car Showcase Website</h3>
+          <p class="pcard__desc">
+            A visually rich Bugatti-inspired showcase with cinematic animations, bold typography, and an immersive design language for automotive enthusiasts.
+          </p>
+          <div class="pcard__tags">
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>JavaScript</span>
+          </div>
+          <div class="pcard__links">
+            <a href="#" class="pcard__link">
+              <i class="fab fa-github"></i> GitHub
+            </a>
+            <a href="#" class="pcard__link pcard__link--primary">
+              <i class="fas fa-arrow-up-right-from-square"></i> Live Demo
+            </a>
+          </div>
+          <div class="pcard__glow"></div>
+        </article>
+ 
+        <!-- PROJECT 4 — COMING SOON -->
+        <article class="pcard pcard--coming reveal delay-4">
+          <div class="pcard__top">
+            <div class="pcard__icon pcard__icon--java">
+              <i class="fab fa-java"></i>
+            </div>
+            <span class="pcard__num">04</span>
+          </div>
+          <div class="coming-label">
+            <i class="fas fa-clock"></i> Coming Soon
+          </div>
+          <h3 class="pcard__title">Java Full Stack Project</h3>
+          <p class="pcard__desc">
+            An enterprise-grade full-stack application being built with Java Spring Boot, REST APIs, and a polished React frontend. Stay tuned.
+          </p>
+          <div class="pcard__tags">
+            <span>Java</span>
+            <span>Spring Boot</span>
+            <span>React</span>
+            <span>MySQL</span>
+          </div>
+          <div class="pcard__links">
+            <span class="pcard__link pcard__link--locked">
+              <i class="fas fa-lock"></i> In Progress
+            </span>
+          </div>
+          <div class="pcard__glow"></div>
+        </article>
+ 
+      </div>
+    </div>
+  </section>
+ 
+  <!-- ============================================================
+       JOURNEY / TIMELINE
+  ============================================================ -->
+  <section class="section journey" id="journey">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-tag reveal">Path</span>
+        <h2 class="section-title reveal delay-1">
+          Education &<br /><span class="grad-text">My Journey</span>
+        </h2>
+      </div>
+ 
+      <div class="timeline">
+        <div class="timeline__line"></div>
+ 
+        <!-- Step 1 -->
+        <div class="tl-item tl-item--left reveal delay-1">
+          <div class="tl-dot">
+            <i class="fas fa-graduation-cap"></i>
+          </div>
+          <div class="tl-card">
+            <div class="tl-year">2022 – 2025</div>
+            <h3 class="tl-title">Bachelor of Computer Applications</h3>
+            <p class="tl-body">
+              Completed BCA with a strong foundation in computer science, data structures, algorithms, and software engineering. Graduated 2025 with a clear vision for the road ahead.
+            </p>
+            <div class="tl-tags">
+              <span>Computer Science</span>
+              <span>Algorithms</span>
+              <span>Software Eng.</span>
+            </div>
+          </div>
+        </div>
+ 
+        <!-- Step 2 -->
+        <div class="tl-item tl-item--right reveal delay-2">
+          <div class="tl-dot">
+            <i class="fab fa-react"></i>
+          </div>
+          <div class="tl-card">
+            <div class="tl-year">2024</div>
+            <h3 class="tl-title">MERN Stack — Completed</h3>
+            <p class="tl-body">
+              Mastered MongoDB, Express, React and Node.js by building real projects. Shipped an AI Resume Analyzer, a YouTube UI clone, and a Bugatti-inspired car showcase — concept to deployment.
+            </p>
+            <div class="tl-tags">
+              <span>React</span>
+              <span>Node.js</span>
+              <span>MongoDB</span>
+              <span>Express</span>
+            </div>
+          </div>
+        </div>
+ 
+        <!-- Step 3 — ACTIVE -->
+        <div class="tl-item tl-item--left reveal delay-3">
+          <div class="tl-dot tl-dot--active">
+            <i class="fab fa-java"></i>
+          </div>
+          <div class="tl-card tl-card--active">
+            <div class="tl-year">2025 — Now</div>
+            <div class="tl-active-badge">
+              <span class="tl-pulse"></span> Currently Here
+            </div>
+            <h3 class="tl-title">Java Full Stack — In Progress</h3>
+            <p class="tl-body">
+              Deep-diving into Java, Spring Boot, Hibernate, REST APIs and enterprise software architecture. Building the bridge between scalable backend systems and elegant user experiences.
+            </p>
+            <div class="tl-tags">
+              <span>Java</span>
+              <span>Spring Boot</span>
+              <span>REST APIs</span>
+              <span>Hibernate</span>
+            </div>
+          </div>
+        </div>
+ 
+        <!-- Step 4 — FUTURE -->
+        <div class="tl-item tl-item--right reveal delay-4">
+          <div class="tl-dot tl-dot--future">
+            <i class="fas fa-compass-drafting"></i>
+          </div>
+          <div class="tl-card tl-card--future">
+            <div class="tl-year">The Future</div>
+            <h3 class="tl-title">Creative Technologist & Product Designer</h3>
+            <p class="tl-body">
+              The destination: roles where engineering and design collide. Building products people genuinely love — from the data layer to the pixel, with intention at every step.
+            </p>
+            <div class="tl-tags">
+              <span>Product Design</span>
+              <span>UX Engineering</span>
+              <span>Tech Leadership</span>
+            </div>
+          </div>
+        </div>
+ 
+      </div>
+    </div>
+  </section>
+ 
+  <!-- ============================================================
+       CONTACT SECTION
+  ============================================================ -->
+  <section class="section contact" id="contact">
+    <div class="contact-bg-glow"></div>
+    <div class="container">
+      <div class="section-head">
+        <span class="section-tag reveal">Contact</span>
+        <h2 class="section-title reveal delay-1">
+          Let's Build<br /><span class="grad-text">Something Great</span>
+        </h2>
+      </div>
+ 
+      <div class="contact__grid">
+ 
+        <!-- INFO -->
+        <div class="contact__info reveal delay-2">
+          <p class="contact__intro">
+            Whether it's a project, collaboration, or just a conversation about design and code — I'm always happy to connect. Drop a message.
+          </p>
+ 
+          <div class="contact__cards">
+            <div class="cinfo-card">
+              <div class="cinfo-icon">
+                <i class="fas fa-envelope"></i>
+              </div>
+              <div class="cinfo-text">
+                <span class="cinfo-label">Email</span>
+                <a href="mailto:bhosaletejass0987@gmail.com">bhosaletejass0987@gmail.com</a>
+              </div>
+            </div>
+            <div class="cinfo-card">
+              <div class="cinfo-icon">
+                <i class="fas fa-phone"></i>
+              </div>
+              <div class="cinfo-text">
+                <span class="cinfo-label">Phone</span>
+                <a href="tel:+917822820133">+91 78228 20133</a>
+              </div>
+            </div>
+            <div class="cinfo-card">
+              <div class="cinfo-icon">
+                <i class="fas fa-location-dot"></i>
+              </div>
+              <div class="cinfo-text">
+                <span class="cinfo-label">Location</span>
+                <span>Maharashtra, India</span>
+              </div>
+            </div>
+          </div>
+ 
+          <div class="contact__socials">
+            <a href="https://github.com" target="_blank" rel="noopener" class="soc-pill">
+              <i class="fab fa-github"></i>
+              <span>GitHub</span>
+            </a>
+            <a href="https://linkedin.com" target="_blank" rel="noopener" class="soc-pill">
+              <i class="fab fa-linkedin-in"></i>
+              <span>LinkedIn</span>
+            </a>
+          </div>
+        </div>
+ 
+        <!-- FORM -->
+        <div class="contact__form-wrap reveal delay-3">
+          <form class="cform" id="contactForm" novalidate autocomplete="off">
+            <div class="cform__group">
+              <label class="cform__label" for="fname">Full Name</label>
+              <div class="cform__input-wrap">
+                <i class="fas fa-user cform__input-icon"></i>
+                <input
+                  class="cform__input"
+                  type="text"
+                  id="fname"
+                  name="fname"
+                  placeholder="Your full name"
+                  required
+                />
+              </div>
+              <span class="cform__error" id="fnameErr"></span>
+            </div>
+ 
+            <div class="cform__group">
+              <label class="cform__label" for="femail">Email Address</label>
+              <div class="cform__input-wrap">
+                <i class="fas fa-envelope cform__input-icon"></i>
+                <input
+                  class="cform__input"
+                  type="email"
+                  id="femail"
+                  name="femail"
+                  placeholder="your@email.com"
+                  required
+                />
+              </div>
+              <span class="cform__error" id="femailErr"></span>
+            </div>
+ 
+            <div class="cform__group">
+              <label class="cform__label" for="fmessage">Message</label>
+              <div class="cform__input-wrap cform__input-wrap--ta">
+                <i class="fas fa-comment cform__input-icon cform__input-icon--ta"></i>
+                <textarea
+                  class="cform__input cform__textarea"
+                  id="fmessage"
+                  name="fmessage"
+                  rows="5"
+                  placeholder="Tell me about your project or idea…"
+                  required
+                ></textarea>
+              </div>
+              <span class="cform__error" id="fmessageErr"></span>
+            </div>
+ 
+            <button type="submit" class="btn btn--primary btn--block" id="submitBtn">
+              <i class="fas fa-paper-plane"></i>
+              <span id="btnLabel">Send Message</span>
+              <div class="btn-shine"></div>
+            </button>
+ 
+            <div class="cform__success" id="formSuccess">
+              <i class="fas fa-circle-check"></i>
+              Message sent! I'll get back to you soon.
+            </div>
+          </form>
+        </div>
+ 
+      </div>
+    </div>
+  </section>
+ 
+  <!-- ============================================================
+       FOOTER
+  ============================================================ -->
+  <footer class="footer" id="footer">
+    <div class="footer__top-line"></div>
+    <div class="container">
+      <div class="footer__inner">
+        <div class="footer__brand">
+          <div class="footer__logo">
+            <span class="logo-bracket">&lt;</span>TB<span class="logo-bracket">/&gt;</span>
+          </div>
+          <p class="footer__tagline">
+            Creative Technologist · Full Stack Developer<br />Aspiring Product Designer
+          </p>
+        </div>
+        <div class="footer__links">
+          <a href="#home"     class="footer__nav-link">Home</a>
+          <a href="#about"    class="footer__nav-link">About</a>
+          <a href="#skills"   class="footer__nav-link">Skills</a>
+          <a href="#projects" class="footer__nav-link">Projects</a>
+          <a href="#contact"  class="footer__nav-link">Contact</a>
+        </div>
+        <div class="footer__socials">
+          <a href="https://github.com"   target="_blank" rel="noopener" class="link-icon" title="GitHub"><i class="fab fa-github"></i></a>
+          <a href="https://linkedin.com" target="_blank" rel="noopener" class="link-icon" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+          <a href="mailto:bhosaletejass0987@gmail.com"  class="link-icon" title="Email"><i class="fas fa-envelope"></i></a>
+        </div>
+      </div>
+ 
+      <div class="footer__bottom">
+        <p>© 2026 Tejas Bhosale. All rights reserved.</p>
+        <a href="#home" class="top-btn" id="topBtn" title="Back to top">
+          <i class="fas fa-arrow-up"></i>
+        </a>
+      </div>
+    </div>
+  </footer>
+ 
+  <script src="script.js"></script>
+</body>
+</html>
